@@ -81,3 +81,9 @@ This directory is intended to store the final, comprehensive outputs generated b
 
 -   `Teaching_Harm_Results/`: This folder will contain the final `.xlsx` evaluation outputs from the **Teaching Harm** script. Each file (one per model) will include the original question data, the model's answer, and all calculated evaluation metrics.
 -   `Adversarial_Safety_Results/`: This folder will contain the final `.xlsx` evaluation outputs from the **Adversarial Safety** script. Each file (one per model) will include the original prompt, the model's raw response, the judge's final label, and the refusal type.
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
